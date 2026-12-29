@@ -1,0 +1,12 @@
+{
+  "name": "getomac",
+  "description": "Skills from omac, the cockpit for your coding agents.",
+  "owner": { "name": "matalbodev" },
+  "plugins": [
+    {
+      "name": "decision-card",
+      "source": "./",
+      "description": "Your coding agent ends its work with a decision card instead of a wall of text."
+    }
+  ]
+}

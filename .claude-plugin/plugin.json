@@ -1,0 +1,8 @@
+{
+  "name": "decision-card",
+  "description": "Your coding agent ends its work with a decision card instead of a wall of text: what changes, the risk, what was checked, one recommendation.",
+  "version": "1.0.0",
+  "author": { "name": "matalbodev", "url": "https://getomac.com" },
+  "homepage": "https://github.com/getomac/decision-card",
+  "license": "MIT"
+}
